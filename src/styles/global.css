@@ -1,0 +1,45 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@font-face {
+  font-family: 'Bricolage Grotesque';
+  src: url('/fonts/bricolage-grotesque.woff2') format('woff2');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+/* Colors come from the photo: navy shirt, green leaves. */
+:root {
+  --paper: #f1f5ee;
+  --ink: #14263a;
+  --muted: #475a5f;
+  --leaf: #2f6b35;
+  --line: #c9d5c5;
+  --on-leaf: #ffffff;
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #0f1b27;
+    --ink: #eaf1e8;
+    --muted: #a9bab4;
+    --leaf: #9ccb7c;
+    --line: #2b3d49;
+    --on-leaf: #0f1b27;
+  }
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: 'Bricolage Grotesque', system-ui, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.6;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--leaf);
+  outline-offset: 3px;
+}
